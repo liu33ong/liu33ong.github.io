@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私人俱乐部_高端会员制俱乐部推荐_私人会所入会指南</title>
+<meta name="description" content="私人俱乐部汇聚高端会员制会所与圈层社交资源，提供俱乐部类型解析、入会门槛与年费对照、精选会所推荐、体验路径与真实会员评论，适合关注精英社交与私密空间的人群参考。">
+<meta name="keywords" content="会员制会所,高端社交圈,入会门槛,私密空间,圈层活动">
+<style>
+:root{
+  --ink:#1b1a17;
+  --ink-soft:#4a463f;
+  --muted:#7b756a;
+  --line:#e3ddd2;
+  --line-strong:#cfc6b6;
+  --bg:#f7f4ee;
+  --panel:#ffffff;
+  --panel-warm:#faf7f0;
+  --brand:#6b4f2a;
+  --brand-deep:#3f2d16;
+  --gold:#a9863f;
+  --gold-soft:#d9c495;
+  --accent:#7c2d2d;
+  --radius:14px;
+  --radius-sm:8px;
+  --shadow:0 2px 10px rgba(50,38,20,.06);
+  --shadow-lg:0 10px 30px rgba(50,38,20,.10);
+  --stick-offset:104px;
+  --serif:"Songti SC","STSong","Noto Serif SC",Georgia,serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick-offset)}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:15.5px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.3;margin:0;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px;border-radius:4px}
+
+/* ---------- 公告条 ---------- */
+.announce{
+  background:var(--brand-deep);color:#f2e8d5;
+  font-size:13px;letter-spacing:.02em;
+  position:sticky;top:0;z-index:60;
+}
+.announce .wrap{
+  max-width:1320px;margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--gold-soft);
+  box-shadow:0 0 0 3px rgba(217,196,149,.22);flex:none;
+}
+.announce b{color:#fff;font-weight:600}
+.announce a{margin-left:auto;color:var(--gold-soft);border-bottom:1px dotted var(--gold-soft);white-space:nowrap}
+.announce a:hover{color:#fff}
+
+/* ---------- 页头 ---------- */
+.site-head{
+  position:sticky;top:35px;z-index:55;
+  background:rgba(247,244,238,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1320px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text .cn{font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:.06em;color:var(--brand-deep)}
+.brand-text .en{font-size:10px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.main-nav a{
+  font-size:14px;padding:6px 12px;border-radius:20px;color:var(--ink-soft);
+  transition:.18s;white-space:nowrap;
+}
+.main-nav a:hover{background:var(--panel-warm);color:var(--brand)}
+.head-cta{
+  display:flex;align-items:center;gap:8px;flex:none;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--brand);background:var(--brand);color:#fff;
+  padding:8px 16px;border-radius:22px;font-size:13.5px;transition:.18s;
+}
+.btn:hover{background:var(--brand-deep);border-color:var(--brand-deep)}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--line-strong)}
+.btn.ghost:hover{background:var(--panel-warm);border-color:var(--gold)}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  max-width:1320px;margin:0 auto;padding:44px 20px 40px;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;
+}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.18em;color:var(--gold);
+  text-transform:uppercase;margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--gold-soft)}
+.hero h1{
+  font-size:clamp(34px,4.4vw,52px);letter-spacing:.06em;color:var(--brand-deep);
+  margin-bottom:16px;
+}
+.hero h1 .thin{font-weight:400;color:var(--gold);}
+.hero-desc{
+  color:var(--ink-soft);font-size:15.5px;max-width:520px;margin-bottom:24px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+.hero-stats .num{font-family:var(--serif);font-size:24px;color:var(--brand);font-weight:700;line-height:1.1}
+.hero-stats .lab{font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+
+.hero-visual{
+  position:relative;
+  background:linear-gradient(160deg,#fbf8f1 0%,#efe6d4 100%);
+  border:1px solid var(--line-strong);
+  border-radius:20px;
+  padding:26px;
+  box-shadow:var(--shadow-lg);
+  overflow:hidden;
+}
+.hero-visual::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 10%,rgba(169,134,63,.14),transparent 55%);
+  pointer-events:none;
+}
+.hv-card{
+  background:rgba(255,255,255,.86);border:1px solid var(--line);
+  border-radius:12px;padding:16px 18px;box-shadow:var(--shadow);
+  position:relative;z-index:1;
+}
+.hv-card + .hv-card{margin-top:12px}
+.hv-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.hv-title{font-family:var(--serif);font-size:16px;color:var(--brand-deep);font-weight:700}
+.hv-tag{font-size:11px;padding:2px 8px;border-radius:10px;background:var(--panel-warm);color:var(--gold);border:1px solid var(--gold-soft);white-space:nowrap}
+.hv-meta{font-size:12.5px;color:var(--muted);margin-top:4px}
+.hv-bar{height:5px;border-radius:3px;background:var(--line);margin-top:10px;overflow:hidden}
+.hv-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--brand));border-radius:3px}
+.hv-mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;position:relative;z-index:1}
+.hv-mini div{
+  background:rgba(255,255,255,.7);border:1px solid var(--line);
+  border-radius:10px;padding:10px 12px;font-size:12.5px;color:var(--ink-soft);
+}
+.hv-mini b{display:block;font-family:var(--serif);font-size:18px;color:var(--brand);line-height:1.2}
+.hv-seal{
+  position:absolute;right:16px;bottom:16px;width:74px;height:74px;opacity:.5;z-index:0;
+}
+
+/* ---------- 主容器 ---------- */
+.container{max-width:1320px;margin:0 auto;padding:0 20px 70px}
+.layout{
+  display:grid;grid-template-columns:200px minmax(0,1fr) 270px;gap:32px;
+  align-items:start;
+}
+.side-left{position:sticky;top:calc(var(--stick-offset) + 8px)}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 14px;box-shadow:var(--shadow);
+}
+.side-card + .side-card{margin-top:16px}
+.side-title{
+  font-family:var(--serif);font-size:13.5px;letter-spacing:.14em;color:var(--gold);
+  text-transform:uppercase;margin-bottom:10px;display:flex;align-items:center;gap:8px;
+}
+.side-title::after{content:"";flex:1;height:1px;background:var(--line)}
+.chan-list a{
+  display:flex;align-items:center;gap:9px;padding:8px 9px;border-radius:8px;
+  font-size:14px;color:var(--ink-soft);transition:.16s;
+}
+.chan-list a:hover{background:var(--panel-warm);color:var(--brand)}
+.chan-list .ic{
+  width:22px;height:22px;border-radius:6px;flex:none;display:grid;place-items:center;
+  background:var(--panel-warm);border:1px solid var(--line);font-size:11px;color:var(--gold);
+  font-family:var(--serif);
+}
+.chan-list .cnt{margin-left:auto;font-size:11.5px;color:var(--muted)}
+
+.side-rule{font-size:12.5px;color:var(--muted);line-height:1.7}
+.side-rule li{padding:7px 0;border-bottom:1px dashed var(--line);display:flex;gap:8px}
+.side-rule li:last-child{border-bottom:none}
+.side-rule .k{color:var(--brand);font-weight:600;flex:none}
+
+/* ---------- 通用板块 ---------- */
+.section{margin-bottom:44px;scroll-margin-top:var(--stick-offset)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head h2{font-size:23px;color:var(--brand-deep);letter-spacing:.03em;position:relative;padding-left:14px}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:6px;bottom:6px;width:3px;
+  background:linear-gradient(var(--gold),var(--brand));border-radius:2px;
+}
+.sec-head .sub{font-size:13px;color:var(--muted);max-width:520px}
+.sec-head .more{font-size:13px;color:var(--gold);border-bottom:1px solid var(--gold-soft);white-space:nowrap}
+.sec-head .more:hover{color:var(--brand)}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow);
+}
+.overview p + p{margin-top:12px}
+.overview .lead{font-size:16px;color:var(--ink)}
+.overview strong{color:var(--brand);font-weight:600}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.club-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.2s;display:flex;flex-direction:column;
+}
+.club-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--line-strong)}
+.club-card .cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-warm)}
+.club-card .cover img{width:100%;height:100%;object-fit:cover}
+.club-card .badge{
+  position:absolute;top:10px;left:10px;font-size:11px;padding:3px 9px;border-radius:12px;
+  background:rgba(63,45,22,.82);color:#f2e8d5;backdrop-filter:blur(4px);
+}
+.club-card .heat{
+  position:absolute;bottom:10px;right:10px;font-size:11px;padding:2px 8px;border-radius:10px;
+  background:rgba(255,255,255,.9);color:var(--brand);border:1px solid var(--gold-soft);
+}
+.club-card .body{padding:14px 15px 16px;display:flex;flex-direction:column;flex:1}
+.club-card h3{font-size:16px;color:var(--brand-deep);margin-bottom:6px}
+.club-card .desc{font-size:13px;color:var(--ink-soft);line-height:1.65;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+.tag{font-size:11.5px;padding:2px 8px;border-radius:10px;background:var(--panel-warm);color:var(--brand);border:1px solid var(--line)}
+.tag.gold{color:var(--gold);border-color:var(--gold-soft)}
+
+/* 更新流 */
+.feed{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.feed li{display:flex;gap:14px;padding:13px 18px;border-bottom:1px solid var(--line);align-items:baseline}
+.feed li:last-child{border-bottom:none}
+.feed li:hover{background:var(--panel-warm)}
+.feed .time{font-size:12px;color:var(--gold);flex:none;width:64px;font-variant-numeric:tabular-nums}
+.feed .name{font-weight:600;color:var(--ink);flex:none}
+.feed .txt{font-size:13.5px;color:var(--ink-soft)}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 16px;transition:.18s;box-shadow:var(--shadow);
+}
+.cat-item:hover{border-color:var(--gold);background:var(--panel-warm);transform:translateY(-2px)}
+.cat-item .cn{font-family:var(--serif);font-size:16px;color:var(--brand-deep);font-weight:700}
+.cat-item .en{font-size:10.5px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;margin-bottom:4px}
+.cat-item .d{font-size:12.5px;color:var(--muted);margin-top:5px}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 30px;box-shadow:var(--shadow);
+}
+.article h3{font-size:18px;color:var(--brand-deep);margin:22px 0 8px}
+.article h3:first-child{margin-top:0}
+.article p{color:var(--ink-soft);font-size:15px}
+.article p + p{margin-top:9px}
+.article ul{margin:10px 0 4px;display:grid;gap:7px}
+.article ul li{position:relative;padding-left:18px;font-size:14.5px;color:var(--ink-soft)}
+.article ul li::before{content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:50%;background:var(--gold-soft)}
+.article .quote{
+  border-left:3px solid var(--gold);background:var(--panel-warm);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-family:var(--serif);
+  color:var(--brand-deep);font-size:15px;margin:14px 0;
+}
+
+/* 体验路径 步骤 */
+.steps{counter-reset:step;display:grid;gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px 18px 62px;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;left:18px;top:16px;font-family:var(--serif);font-size:22px;
+  color:var(--gold);font-weight:700;
+}
+.step h4{font-size:15.5px;color:var(--brand-deep);margin-bottom:4px}
+.step p{font-size:14px;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:10px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0 18px;box-shadow:var(--shadow);transition:.18s;
+}
+.faq details[open]{border-color:var(--gold-soft);background:var(--panel-warm)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:15px 30px 15px 0;position:relative;
+  font-family:var(--serif);font-size:15.5px;color:var(--brand-deep);font-weight:700;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+  font-size:20px;color:var(--gold);font-weight:400;line-height:1;
+}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 0 16px;font-size:14px;color:var(--ink-soft)}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;box-shadow:var(--shadow);
+}
+.cmt .top{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:30px;height:30px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-family:var(--serif);font-size:13px;color:#fff;background:var(--brand);
+}
+.avatar.a2{background:#7c5a2e}.avatar.a3{background:#5d6b4a}.avatar.a4{background:#7c2d2d}
+.avatar.a5{background:#4a5a6b}.avatar.a6{background:#8a6d3b}
+.cmt .who{font-size:13.5px;font-weight:600;color:var(--ink)}
+.cmt .star{margin-left:auto;font-size:11.5px;color:var(--gold);letter-spacing:.06em}
+.cmt .txt{font-size:13.5px;color:var(--ink-soft);line-height:1.65}
+
+/* 资讯 */
+.news{display:grid;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.18s;
+}
+.news-item:hover{border-color:var(--line-strong);transform:translateX(3px)}
+.news-item img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
+.news-item .nb{padding:14px 16px 14px 0}
+.news-item .date{font-size:11.5px;color:var(--gold);letter-spacing:.05em}
+.news-item h4{font-size:15.5px;color:var(--brand-deep);margin:3px 0 4px}
+.news-item p{font-size:13px;color:var(--ink-soft)}
+
+/* 标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:9px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.tag-index a{
+  font-size:13.5px;padding:6px 14px;border-radius:20px;border:1px solid var(--line-strong);
+  color:var(--ink-soft);transition:.16s;background:var(--bg);
+}
+.tag-index a:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tag-index a.golden{border-color:var(--gold-soft);color:var(--brand);background:var(--panel-warm)}
+
+/* 榜单 */
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.rank li{display:flex;align-items:center;gap:14px;padding:12px 18px;border-bottom:1px solid var(--line)}
+.rank li:last-child{border-bottom:none}
+.rank .no{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--gold-soft);width:28px;flex:none;text-align:center}
+.rank li:nth-child(1) .no{color:var(--gold)}
+.rank li:nth-child(2) .no{color:#b9a06a}
+.rank li:nth-child(3) .no{color:#c0a67a}
+.rank .nm{font-weight:600;font-size:14.5px;color:var(--ink)}
+.rank .tp{font-size:12px;color:var(--muted);margin-left:auto;flex:none}
+.rank .sc{font-size:12.5px;color:var(--brand);font-weight:600;width:46px;text-align:right;flex:none}
+
+/* 右栏 */
+.aside-block{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.aside-block + .aside-block{margin-top:16px}
+.hot-list li{display:flex;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.hot-list li:last-child{border-bottom:none}
+.hot-list .idx{font-family:var(--serif);color:var(--gold);font-weight:700;width:18px;flex:none}
+.hot-list a:hover{color:var(--brand)}
+.hot-list .m{display:block;font-size:11.5px;color:var(--muted)}
+
+/* 页尾 */
+.site-foot{background:var(--brand-deep);color:#e6dcc8;padding:44px 0 26px;margin-top:20px}
+.foot-inner{max-width:1320px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.foot-brand .brand-text .cn{color:#f2e8d5}
+.foot-brand p{font-size:13px;color:#b5a998;margin-top:12px;max-width:280px;line-height:1.7}
+.foot-col h5{font-family:var(--serif);font-size:14px;color:var(--gold-soft);letter-spacing:.08em;margin-bottom:12px}
+.foot-col a{display:block;font-size:13px;color:#b5a998;padding:4px 0}
+.foot-col a:hover{color:#fff}
+.foot-bottom{
+  max-width:1320px;margin:30px auto 0;padding:18px 20px 0;
+  border-top:1px solid rgba(217,196,149,.2);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font-size:12px;color:#8f8474;
+}
+.foot-bottom a{color:#b5a998}
+.foot-bottom a:hover{color:#fff}
+
+/* 响应式 */
+@media (max-width:1100px){
+  .layout{grid-template-columns:180px minmax(0,1fr);}
+  .side-right{grid-column:1 / -1;position:static}
+  .side-right .aside-block{display:inline-block;vertical-align:top;width:calc(50% - 10px);margin-right:16px}
+  .side-right .aside-block:nth-child(even){margin-right:0}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{grid-template-columns:1fr;gap:30px}
+  .foot-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--stick-offset:150px}
+  .head-inner{gap:10px;padding:10px 14px}
+  .main-nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px;margin-left:0}
+  .main-nav a{flex:none}
+  .head-cta{margin-left:auto}
+  .announce .wrap{padding:7px 14px;font-size:12px}
+  .announce a{margin-left:0}
+  .hero{padding:30px 14px 26px}
+  .container{padding:0 14px 50px}
+  .layout{grid-template-columns:1fr;gap:22px}
+  .side-left{position:static}
+  .chan-list{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+  .side-right .aside-block{display:block;width:100%;margin-right:0}
+  .card-grid,.cat-grid,.comments{grid-template-columns:1fr}
+  .overview,.article{padding:20px 18px}
+  .news-item{grid-template-columns:110px minmax(0,1fr);gap:12px}
+  .news-item .nb{padding:12px 12px 12px 0}
+  .foot-inner{grid-template-columns:1fr;gap:22px}
+  .feed li{flex-wrap:wrap;gap:4px 10px}
+  .feed .time{width:auto}
+  .sec-head h2{font-size:20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 公告条 -->
+<div class="announce" role="region" aria-label="站点公告">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span><b>本月新增 9 家会员制会所档案</b>，含上海外滩、深圳湾、成都麓湖三地新开空间</span>
+    <a href="#latest">查看更新明细 →</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site-head">
+  <div class="head-inner">
+    <a href="#top" class="brand" aria-label="私人俱乐部 首页">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" fill="none" stroke="#a9863f" stroke-width="1.4"/>
+        <path d="M14 30V20l10-6 10 6v10" fill="none" stroke="#3f2d16" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M19 30v-6a5 5 0 0 1 10 0v6" fill="none" stroke="#a9863f" stroke-width="1.6"/>
+        <circle cx="24" cy="14" r="1.6" fill="#a9863f"/>
+      </svg>
+      <span class="brand-text">
+        <span class="cn">私人俱乐部</span>
+        <span class="en">Private Club</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#overview">概览</a>
+      <a href="#featured">精选会所</a>
+      <a href="#latest">最新动态</a>
+      <a href="#category">分类</a>
+      <a href="#insight">深度解析</a>
+      <a href="#guide">体验路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">会员评论</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn ghost" href="#rank">热门榜单</a>
+      <a class="btn" href="#featured">入会咨询</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <span class="eyebrow">Members Only · 圈层社交</span>
+    <h1>私人俱乐部</h1>
+    <p class="hero-desc">从外滩江景会所到麓湖湖畔俱乐部，梳理会员制空间的类型、入会门槛、年费结构与圈层活动，帮助你在投入会籍之前看清每一家的真实气质。</p>
+    <div class="hero-actions">
+      <a class="btn" href="#featured">浏览精选会所</a>
+      <a class="btn ghost" href="#guide">了解入会路径</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="num">126</div><div class="lab">在册会所档案</div></div>
+      <div><div class="num">18</div><div class="lab">覆盖城市</div></div>
+      <div><div class="num">9</div><div class="lab">本月新增</div></div>
+    </div>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="hv-card">
+      <div class="hv-row">
+        <span class="hv-title">外滩源 · 江景商务会所</span>
+        <span class="hv-tag">审核制</span>
+      </div>
+      <div class="hv-meta">年费 ¥38,000 起 · 会员约 800 人 · 推荐入会</div>
+      <div class="hv-bar"><i style="width:82%"></i></div>
+    </div>
+    <div class="hv-card">
+      <div class="hv-row">
+        <span class="hv-title">麓湖 · 湖畔家庭俱乐部</span>
+        <span class="hv-tag">家庭会籍</span>
+      </div>
+      <div class="hv-meta">年费 ¥16,800 起 · 含亲子活动与游艇码头</div>
+      <div class="hv-bar"><i style="width:64%"></i></div>
+    </div>
+    <div class="hv-mini">
+      <div><b>¥2.6万</b>平均年费中位数</div>
+      <div><b>3—6周</b>审核周期常见区间</div>
+    </div>
+    <svg class="hv-seal" viewBox="0 0 80 80" aria-hidden="true">
+      <circle cx="40" cy="40" r="36" fill="none" stroke="#a9863f" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <text x="40" y="36" text-anchor="middle" font-size="10" fill="#a9863f" font-family="serif">PRIVATE</text>
+      <text x="40" y="50" text-anchor="middle" font-size="10" fill="#a9863f" font-family="serif">CLUB</text>
+    </svg>
+  </div>
+</section>
+
+<div class="container">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="side-left" aria-label="频道索引">
+      <div class="side-card">
+        <div class="side-title">频道</div>
+        <nav class="chan-list">
+          <a href="#featured"><span class="ic">商</span>商务会所<span class="cnt">32</span></a>
+          <a href="#featured"><span class="ic">家</span>家庭会籍<span class="cnt">24</span></a>
+          <a href="#featured"><span class="ic">运</span>运动俱乐部<span class="cnt">19</span></a>
+          <a href="#category"><span class="ic">艺</span>艺术沙龙<span class="cnt">16</span></a>
+          <a href="#category"><span class="ic">酒</span>酒庄与雪茄<span class="cnt">13</span></a>
+          <a href="#category"><span class="ic">游</span>游艇会<span class="cnt">11</span></a>
+          <a href="#rank"><span class="ic">榜</span>热门榜单<span class="cnt">10</span></a>
+          <a href="#faq"><span class="ic">问</span>入会问答<span class="cnt">6</span></a>
+        </nav>
+      </div>
+      <div class="side-card">
+        <div class="side-title">入会常识</div>
+        <ul class="side-rule">
+          <li><span class="k">审核</span><span>多数会所设推荐人+面谈环节</span></li>
+          <li><span class="k">年费</span><span>含基础权益，餐饮另计居多</span></li>
+          <li><span class="k">转让</span><span>会籍转让需理事会同意</span></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main>
+
+      <!-- 概览 -->
+      <section class="section" id="overview">
+        <div class="sec-head">
+          <h2>私人俱乐部领域概览</h2>
+        </div>
+        <div class="overview">
+          <p class="lead">私人俱乐部是以会员制为基础、以推荐与审核为门槛的社交与生活方式空间。它不是普通餐厅或酒店，核心价值在于稳定的圈层结构、可控的社交密度，以及长期积累的服务默契。</p>
+          <p>按功能划分，常见方向包括<strong>商务会所</strong>（侧重会客、洽谈与私宴）、<strong>家庭会籍</strong>（含亲子活动、泳池与营地）、<strong>运动俱乐部</strong>（高尔夫、网球、马术、击剑）、<strong>艺术沙龙</strong>（展览预展、藏家夜）、<strong>酒庄与雪茄会</strong>以及<strong>游艇会</strong>。不同方向的入会门槛差异很大：商务会所多采用推荐人加面谈制，家庭会籍更看重居住区域与家庭成员结构，游艇会则往往与泊位资源绑定。</p>
+          <p>当前值得关注的变化是，一批新开空间从“重排场”转向“重日常”——把会所做成可长期使用的第二客厅，减少一次性打卡属性。选择时更应关注会员构成是否稳定、活动频率是否匹配你的作息，而不是单看装修与地段。</p>
+        </div>
+      </section>
+
+      <!-- 精选会所 -->
+      <section class="section" id="featured">
+        <div class="sec-head">
+          <h2>精选会所推荐</h2>
+          <span class="sub">按类型、年费与活动密度筛选，标注审核方式与会员规模</span>
+          <a class="more" href="#rank">查看完整榜单 →</a>
+        </div>
+        <div class="card-grid">
+          <article class="club-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/waitan-club21/400/300" alt="外滩源江景商务会所室内会客厅" width="400" height="300" loading="lazy">
+              <span class="badge">商务会所</span>
+              <span class="heat">热度 9.2</span>
+            </div>
+            <div class="body">
+              <h3>外滩源 · 江景商务会所</h3>
+              <p class="desc">面向金融与创意行业管理者的会客型空间，设独立洽谈室与私宴厅，工作日午后开放非预约茶座，会员构成以企业主与合伙人为主。</p>
+              <div class="tags"><span class="tag">审核制</span><span class="tag">私宴</span><span class="tag">江景</span></div>
+            </div>
+          </article>
+
+          <article class="club-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/luhu-family09/400/300" alt="麓湖湖畔家庭俱乐部户外草坪与码头" width="400" height="300" loading="lazy">
+              <span class="badge">家庭会籍</span>
+              <span class="heat">热度 8.7</span>
+            </div>
+            <div class="body">
+              <h3>麓湖 · 湖畔家庭俱乐部</h3>
+              <p class="desc">以家庭为单位入会，含亲子营地、皮划艇码头与四季市集，周末活动排期密集，适合有学龄前儿童且居住半径在半小时内的家庭。</p>
+              <div class="tags"><span class="tag">家庭会籍</span><span class="tag">亲子</span><span class="tag">湖畔</span></div>
+            </div>
+          </article>
+
+          <article class="club-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/shenzhen-golf14/400/300" alt="深圳湾高尔夫与网球运动俱乐部球场" width="400" height="300" loading="lazy">
+              <span class="badge">运动俱乐部</span>
+              <span class="heat">热度 9.0</span>
+            </div>
+            <div class="body">
+              <h3>深圳湾 · 果岭与网球俱乐部</h3>
+              <p class="desc">同时配置短杆练习场与六片硬地网球场，教练团队常驻，会员可按季度预约固定时段，适合把运动当成固定日程的人群。</p>
+              <div class="tags"><span class="tag">高尔夫</span><span class="tag">网球</span><span class="tag">教练常驻</span></div>
+            </div>
+          </article>
+
+          <article class="club-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/art-salon33/400/300" alt="北京艺术沙龙藏家预展现场" width="400" height="300" loading="lazy">
+              <span class="badge">艺术沙龙</span>
+              <span class="heat">热度 8.4</span>
+            </div>
+            <div class="body">
+              <h3>798 · 藏家艺术沙龙</h3>
+              <p class="desc">与画廊联动做展览预展与艺术家对谈，每季度一次小型收藏咨询，会员多为当代艺术的中小藏家与设计从业者。</p>
+              <div class="tags"><span class="tag">预展</span><span class="tag">藏家夜</span><span class="tag">对谈</span></div>
+            </div>
+          </article>
+
+          <article class="club-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/xuejia-cigar27/400/300" alt="雪茄与威士忌会所恒温酒柜与雪茄房" width="400" height="300" loading="lazy">
+              <span class="badge">酒庄雪茄</span>
+              <span class="heat">热度 8.1</span>
+            </div>
+            <div class="body">
+              <h3>衡山路 · 雪茄与威士忌会</h3>
+              <p class="desc">独立恒温雪茄房与单一麦芽酒单，定期举办品鉴与盲品局，会籍规模控制在三百人以内，适合偏好安静夜谈的会员。</p>
+              <div class="tags"><span class="tag">雪茄房</span><span class="tag">品鉴局</span><span class="tag">小规模</span></div>
+            </div>
+          </article>
+
+          <article class="club-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/yacht-marina18/400/300" alt="三亚游艇会码头泊位与帆船" width="400" height="300" loading="lazy">
+              <span class="badge">游艇会</span>
+              <span class="heat">热度 8.9</span>
+            </div>
+            <div class="body">
+              <h3>三亚 · 帆船与游艇会</h3>
+              <p class="desc">会籍与泊位资源绑定，提供帆船培训与近海巡航，旺季泊位紧张，入会前需确认可用船型与年度出海配额。</p>
+              <div class="tags"><span class="tag">泊位</span><span class="tag">帆船培训</span><span class="tag">巡航</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 最新动态 -->
+      <section class="section" id="latest">
+        <div class="sec-head">
+          <h2>最新更新与动态</h2>
+          <span class="sub">新会所开放、会籍规则调整与活动排期</span>
+        </div>
+        <ul class="feed">
+          <li><span class="time">12-03</span><span class="name">外滩源 · 江景商务会所</span><span class="txt">公布 2027 年度会籍方案，新增工作日午间通行权益。</span></li>
+          <li><span class="time">12-02</span><span class="name">麓湖 · 湖畔家庭俱乐部</span><span class="txt">冬季亲子营地开放报名，共 6 期，每期限 40 组家庭。</span></li>
+          <li><span class="time">12-01</span><span class="name">深圳湾 · 果岭与网球俱乐部</span><span class="txt">六片网球场完成翻新，季度预约改为线上抽签制。</span></li>
+          <li><span class="time">11-30</span><span class="name">798 · 藏家艺术沙龙</span><span class="txt">十二月预展名单公布，含三位青年艺术家个展。</span></li>
+          <li><span class="time">11-28</span><span class="name">衡山路 · 雪茄与威士忌会</span><span class="txt">新增艾雷岛产区盲品局，会员可携一位访客。</span></li>
+          <li><span class="time">11-27</span><span class="name">三亚 · 帆船与游艇会</span><span class="txt">发布旺季泊位使用规则，优先保障年度出海次数达标会员。</span></li>
+          <li><span class="time">11-25</span><span class="name">杭州 · 西溪茶事会馆</span><span class="txt">新会所开放体验期，本月接受非会员预约参观。</span></li>
+          <li><span class="time">11-24</span><span class="name">成都 · 麓坊商务会客厅</span><span class="txt">调整访客政策，单次访客需由会员提前 24 小时登记。</span></li>
+          <li><span class="time">11-22</span><span class="name">北京 · 马术与击剑俱乐部</span><span class="txt">冬季室内训练场开放，青少年课程增加周三晚场。</span></li>
+          <li><span class="time">11-20</span><span class="name">广州 · 珠江私宴会</span><span class="txt">主厨团队换任，推出岭南四季菜单。</span></li>
+        </ul>
+      </section>
+
+      <!-- 分类入口 -->
+      <section class="section" id="category">
+        <div class="sec-head">
+          <h2>按类型浏览</h2>
+          <span class="sub">每个类别对应不同的入会方式与使用节奏</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="#featured"><div class="en">Business</div><div class="cn">商务会所</div><div class="d">会客、私宴与临时办公</div></a>
+          <a class="cat-item" href="#featured"><div class="en">Family</div><div class="cn">家庭会籍</div><div class="d">亲子活动与社区型空间</div></a>
+          <a class="cat-item" href="#featured"><div class="en">Sports</div><div class="cn">运动俱乐部</div><div class="d">高尔夫、网球、马术</div></a>
+          <a class="cat-item" href="#insight"><div class="en">Art</div><div class="cn">艺术沙龙</div><div class="d">预展、对谈与收藏咨询</div></a>
+          <a class="cat-item" href="#insight"><div class="en">Cigar</div><div class="cn">酒庄雪茄</div><div class="d">品鉴局与恒温酒窖</div></a>
+          <a class="cat-item" href="#guide"><div class="en">Marina</div><div class="cn">游艇会</div><div class="d">泊位、帆船培训与巡航</div></a>
+          <a class="cat-item" href="#faq"><div class="en">Rules</div><div class="cn">入会规则</div><div class="d">推荐、面谈与年费结构</div></a>
+          <a class="cat-item" href="#rank"><div class="en">Ranking</div><div class="cn">榜单评价</div><div class="d">按口碑与活动密度排序</div></a>
+        </div>
+      </section>
+
+      <!-- 深度解析 -->
+      <section class="section" id="insight">
+        <div class="sec-head">
+          <h2>深度解析：会籍之间差在哪</h2>
+        </div>
+        <div class="article">
+          <h3>商务会所与家庭会籍的使用逻辑不同</h3>
+          <p>商务会所的核心资产是<strong>会客场景</strong>：独立洽谈室、可隔断的私宴厅、临时办公位。它的会员结构偏向企业主、合伙人与自由职业者，活动多为行业交流与闭门分享。家庭会籍的核心资产是<strong>时间与场地</strong>：周末营地、泳池、家庭餐厅，会员构成以同区域家庭为主，评价标准往往是活动排得是否够满、孩子是否愿意反复去。</p>
+          <p>如果你一年只会用三五次，商务会所的价值会被稀释；如果家里有学龄前儿童且住得不远，家庭会籍的实际使用频率通常更高。</p>
+
+          <h3>年费之外的三类隐性成本</h3>
+          <ul>
+            <li><strong>餐饮与酒水：</strong>多数会所年费只含基础权益，私宴与酒单单独结算，需问清是否有最低消费。</li>
+            <li><strong>访客与陪同：</strong>带客次数、是否收费、是否需提前登记，直接影响会所作为社交工具的便利度。</li>
+            <li><strong>转让与退出：</strong>会籍转让通常需理事会同意，部分会所设置锁定期与手续费，入会前应书面确认。</li>
+          </ul>
+
+          <h3>判断一家会所是否值得投入</h3>
+          <p>看三件事：会员规模是否稳定、活动频率是否匹配你的作息、服务团队是否长期固定。会员人数剧烈扩张往往意味着社交密度下降；活动集中在工作日白天，对上班族意义有限；服务人员流动率高，则难以形成默契。</p>
+          <div class="quote">“真正用得上的会所，往往不是最贵的那家，而是你愿意每月去两次的那家。”</div>
+          <p>以运动俱乐部为例，果岭与网球并设的会所更适合把运动当固定日程的人；而只做单一项目的俱乐部，教练深度往往更强。游艇会则要区分“会籍”与“泊位”两套体系，前者是社交资格，后者是资源配额，二者价格与规则完全不同。</p>
+        </div>
+      </section>
+
+      <!-- 体验路径 -->
+      <section class="section" id="guide">
+        <div class="sec-head">
+          <h2>体验与选择路径</h2>
+          <span class="sub">从类型判断到实地体验的四步</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h4>先确定使用场景</h4>
+            <p>是会客洽谈、家庭周末，还是固定运动？场景决定类型，而不是反过来。商务需求优先看洽谈室与私宴厅，家庭需求优先看活动排期与通勤距离。</p>
+          </div>
+          <div class="step">
+            <h4>核对门槛与年费结构</h4>
+            <p>确认是否需要推荐人、审核周期多长、年费包含哪些权益，以及餐饮、访客、停车是否另计。把年费折算成“每次使用成本”更直观。</p>
+          </div>
+          <div class="step">
+            <h4>参加一次真实活动</h4>
+            <p>多数会所允许会员带访客参加公开活动。观察到场会员的构成与交流方式，比看宣传册更能判断是否合拍。</p>
+          </div>
+          <div class="step">
+            <h4>比较同类后再决定</h4>
+            <p>同城同类型至少比较两家，重点看活动密度、会员规模与服务团队稳定性，再结合退出与转让条款做最终判断。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="sec-head">
+          <h2>入会常见问答</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>私人俱乐部一般需要推荐人吗？</summary>
+            <div class="ans">多数商务会所与游艇会采用推荐制，需现有会员推荐并经过面谈；家庭会籍与部分新开空间会放宽为申请加审核。推荐制的目的不是设卡，而是维持会员结构的稳定性。</div>
+          </details>
+          <details>
+            <summary>年费通常包含哪些内容？</summary>
+            <div class="ans">一般包含场地使用权、基础活动参与资格与部分饮品。私宴、酒水、教练课程、访客陪同常单独计费。签约前应索取权益清单，确认是否设最低消费。</div>
+          </details>
+          <details>
+            <summary>商务会所和家庭会籍有什么区别？</summary>
+            <div class="ans">商务会所以会客与私宴场景为主，会员多为企业主与合伙人；家庭会籍以亲子活动、泳池与社区空间为主，按家庭为单位入会。两者在活动时间安排上差异明显。</div>
+          </details>
+          <details>
+            <summary>第一次接触私人俱乐部，从哪类开始比较好？</summary>
+            <div class="ans">建议从允许访客参加公开活动的艺术沙龙或运动俱乐部开始，单次成本低、氛围直观。确认自己真的会高频使用后，再考虑年费较高的商务会所或游艇会。</div>
+          </details>
+          <details>
+            <summary>会籍可以转让或退会吗？</summary>
+            <div class="ans">多数会所允许转让，但需理事会同意并支付手续费，部分设有锁定期。退会条款差异较大，有的按比例退还未使用年费，有的不予退还，务必在合同中确认。</div>
+          </details>
+          <details>
+            <summary>游艇会的会籍和泊位是一回事吗？</summary>
+            <div class="ans">不是。会籍是社交与设施使用资格，泊位是船只停放的资源配额，通常单独计价。旺季泊位紧张时，会所会按年度出海次数或入会年限排序分配。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 评论 -->
+      <section class="section" id="comments">
+        <div class="sec-head">
+          <h2>会员与访客评论</h2>
+          <span class="sub">来自实际到访者的体验反馈，含中性评价</span>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="top"><span class="avatar">陈</span><span class="who">陈默的周末</span><span class="star">★★★★★</span></div><p class="txt">麓湖那家带孩子去了三次，营地老师很稳定，孩子认得人，这点比活动多更重要。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a2">林</span><span class="who">林间小筑</span><span class="star">★★★★☆</span></div><p class="txt">外滩源的洽谈室确实好用，但工作日晚间私宴厅很难订，建议提前一周。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a3">周</span><span class="who">周末击剑手</span><span class="star">★★★★★</span></div><p class="txt">深圳湾的网球场地翻新后脚感好很多，抽签制比抢约公平，就是热门时段还是难中。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a4">苏</span><span class="who">苏打水不加冰</span><span class="star">★★★☆☆</span></div><p class="txt">雪茄会的酒单不错，但空间偏小，人多的时候聊天要凑很近，体验一般。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a5">何</span><span class="who">何以为家</span><span class="star">★★★★☆</span></div><p class="txt">家庭会籍的年费看着不低，算下来每周去一次其实还好，关键是离得近。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a6">赵</span><span class="who">赵先生的茶</span><span class="star">★★★★★</span></div><p class="txt">798 的预展安排得很用心，艺术家本人到场交流，比单纯看展有收获。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar">吴</span><span class="who">吴聊设计</span><span class="star">★★★★☆</span></div><p class="txt">商务会所的访客政策挺关键，有的每次都要登记，临时约人不太方便。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a2">郑</span><span class="who">郑在航行</span><span class="star">★★★★☆</span></div><p class="txt">三亚的帆船培训教练很专业，但旺季泊位确实紧张，出海要提前排。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a3">孙</span><span class="who">孙小满</span><span class="star">★★★☆☆</span></div><p class="txt">某家新开的空间装修漂亮，活动却排得很稀，去了两次就没什么可参加的了。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a4">马</span><span class="who">马场边的猫</span><span class="star">★★★★★</span></div><p class="txt">马术俱乐部的青少年课程加开周三晚场后，接送压力小了不少，教练也稳定。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a5">胡</span><span class="who">胡同口老李</span><span class="star">★★★★☆</span></div><p class="txt">私宴菜单换季之后口味更清爽，价格没怎么涨，算是良心。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a6">钱</span><span class="who">钱塘观潮</span><span class="star">★★★★☆</span></div><p class="txt">西溪那家茶事会馆体验期去看了，空间安静，适合谈事，就是交通稍远。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar">冯</span><span class="who">冯小姐的相机</span><span class="star">★★★★★</span></div><p class="txt">艺术沙龙的藏家夜规模控制得好，不会一屋子人互相递名片，聊得下去。</p></div>
+          <div class="cmt"><div class="top"><span class="avatar a2">褚</span><span class="who">褚先生的酒柜</span><span class="star">★★★☆☆</span></div><p class="txt">盲品局有意思，但场次太少，一年就几回，会籍性价比要自己算。</p></div>
+        </div>
+      </section>
+
+      <!-- 资讯 -->
+      <section class="section" id="news">
+        <div class="sec-head">
+          <h2>相关资讯</h2>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/club-news-open61/600/400" alt="杭州西溪茶事会馆开放体验期现场" width="600" height="400" loading="lazy">
+            <div class="nb">
+              <div class="date">2026-11-25</div>
+              <h4>西溪茶事会馆开放体验期，本月接受非会员预约</h4>
+              <p>新会所以茶事与小型会谈为主，体验期可单次付费进入，适合先感受氛围再考虑会籍。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/club-news-rule44/600/400" alt="会所访客登记规则调整通知" width="600" height="400" loading="lazy">
+            <div class="nb">
+              <div class="date">2026-11-24</div>
+              <h4>多家商务会所收紧访客政策，登记需提前 24 小时</h4>
+              <p>麓坊等会所调整访客流程，临时带客将受限，常需约见客户的会员应提前规划。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/club-news-art72/600/400" alt="十二月艺术预展名单公布" width="600" height="400" loading="lazy">
+            <div class="nb">
+              <div class="date">2026-11-30</div>
+              <h4>十二月艺术预展名单公布，三位青年艺术家个展入选</h4>
+              <p>藏家沙龙公布冬季预展排期，含两场艺术家对谈，会员可携一位访客参加。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/club-news-yacht29/600/400" alt="游艇会旺季泊位分配规则发布" width="600" height="400" loading="lazy">
+            <div class="nb">
+              <div class="date">2026-11-27</div>
+              <h4>三亚游艇会发布旺季泊位规则，按出海次数排序</h4>
+              <p>年度出海次数达标的会员优先获得泊位，新入会者需留意配额与船型限制。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/club-news-family53/600/400" alt="家庭俱乐部冬季营地报名现场" width="600" height="400" loading="lazy">
+            <div class="nb">
+              <div class="date">2026-12-02</div>
+              <h4>麓湖冬季亲子营地开放报名，共 6 期每期限 40 组</h4>
+              <p>营地含自然探索与手工课程，仅对家庭会籍开放，非会员需由会员陪同参与。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/club-news-tennis88/600/400" alt="网球场翻新后预约改为抽签制" width="600" height="400" loading="lazy">
+            <div class="nb">
+              <div class="date">2026-12-01</div>
+              <h4>深圳湾网球场翻新完成，季度预约改为线上抽签</h4>
+              <p>六片硬地场重铺面层，预约规则由先到先得改为抽签，热门时段中签率约三成。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 相关推荐 -->
+      <section class="section" id="related">
+        <div class="sec-head">
+          <h2>延伸方向推荐</h2>
+          <span class="sub">从会籍延伸到具体的圈层活动与配套服务</span>
+        </div>
+        <div class="tag-index">
+          <a href="#insight" class="golden">会籍转让条款</a>
+          <a href="#guide">访客陪同政策</a>
+          <a href="#faq">推荐人制度</a>
+          <a href="#featured">私宴厅预订</a>
+          <a href="#featured">亲子营地课程</a>
+          <a href="#insight">单一麦芽品鉴</a>
+          <a href="#category">帆船培训课程</a>
+          <a href="#rank">年度活动排期</a>
+          <a href="#insight">藏家预展</a>
+          <a href="#guide">年费折算方法</a>
+        </div>
+      </section>
+
+      <!-- 榜单 -->
+      <section class="section" id="rank">
+        <div class="sec-head">
+          <h2>本月口碑榜单</h2>
+          <span class="sub">按活动密度、服务稳定性与会员评价综合排序</span>
+        </div>
+        <ul class="rank">
+          <li><span class="no">1</span><span class="nm">外滩源 · 江景商务会所</span><span class="tp">商务会所</span><span class="sc">9.2</span></li>
+          <li><span class="no">2</span><span class="nm">深圳湾 · 果岭与网球俱乐部</span><span class="tp">运动俱乐部</span><span class="sc">9.0</span></li>
+          <li><span class="no">3</span><span class="nm">三亚 · 帆船与游艇会</span><span class="tp">游艇会</span><span class="sc">8.9</span></li>
+          <li><span class="no">4</span><span class="nm">麓湖 · 湖畔家庭俱乐部</span><span class="tp">家庭会籍</span><span class="sc">8.7</span></li>
+          <li><span class="no">5</span><span class="nm">798 · 藏家艺术沙龙</span><span class="tp">艺术沙龙</span><span class="sc">8.4</span></li>
+          <li><span class="no">6</span><span class="nm">衡山路 · 雪茄与威士忌会</span><span class="tp">酒庄雪茄</span><span class="sc">8.1</span></li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- 右栏 -->
+    <aside class="side-right" aria-label="辅助信息">
+      <div class="aside-block">
+        <div class="side-title">热榜</div>
+        <ul class="hot-list">
+          <li><span class="idx">1</span><a href="#featured">外滩源 · 江景商务会所<span class="m">本周咨询量最高</span></a></li>
+          <li><span class="idx">2</span><a href="#featured">麓湖 · 湖畔家庭俱乐部<span class="m">冬季营地开放报名</span></a></li>
+          <li><span class="idx">3</span><a href="#featured">深圳湾 · 果岭与网球俱乐部<span class="m">球场翻新完成</span></a></li>
+          <li><span class="idx">4</span><a href="#featured">798 · 藏家艺术沙龙<span class="m">十二月预展公布</span></a></li>
+          <li><span class="idx">5</span><a href="#featured">三亚 · 帆船与游艇会<span class="m">旺季规则更新</span></a></li>
+        </ul>
+      </div>
+      <div class="aside-block">
+        <div class="side-title">入会检查清单</div>
+        <ul class="side-rule">
+          <li><span class="k">01</span><span>是否有推荐人与面谈环节</span></li>
+          <li><span class="k">02</span><span>年费包含哪些、另计哪些</span></li>
+          <li><span class="k">03</span><span>访客次数与收费方式</span></li>
+          <li><span class="k">04</span><span>转让与退会的书面条款</span></li>
+          <li><span class="k">05</span><span>活动频率是否匹配作息</span></li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="none" stroke="#d9c495" stroke-width="1.4"/>
+          <path d="M14 30V20l10-6 10 6v10" fill="none" stroke="#f2e8d5" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M19 30v-6a5 5 0 0 1 10 0v6" fill="none" stroke="#d9c495" stroke-width="1.6"/>
+          <circle cx="24" cy="14" r="1.6" fill="#d9c495"/>
+        </svg>
+        <span class="brand-text">
+          <span class="cn">私人俱乐部</span>
+          <span class="en">Private Club</span>
+        </span>
+      </div>
+      <p>记录会员制空间的类型、门槛与真实使用体验，为关注圈层社交与私密空间的人提供可对照的参考。</p>
+    </div>
+    <div class="foot-col">
+      <h5>浏览</h5>
+      <a href="#featured">精选会所</a>
+      <a href="#latest">最新动态</a>
+      <a href="#category">类型分类</a>
+      <a href="#rank">口碑榜单</a>
+    </div>
+    <div class="foot-col">
+      <h5>了解</h5>
+      <a href="#overview">领域概览</a>
+      <a href="#insight">深度解析</a>
+      <a href="#guide">体验路径</a>
+      <a href="#faq">常见问答</a>
+    </div>
+    <div class="foot-col">
+      <h5>社区</h5>
+      <a href="#comments">会员评论</a>
+      <a href="#news">相关资讯</a>
+      <a href="#related">延伸方向</a>
+      <a href="#top">回到顶部</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 私人俱乐部 · 内容为示例条目与公开信息整理，会籍条款以各会所正式合同为准</span>
+    <span>数据更新至 2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 频道内跳转平滑滚动，考虑吸顶偏移
+  function offset(){
+    var a=document.querySelector('.announce'), h=document.querySelector('.site-head');
+    return (a?a.offsetHeight:0)+(h?h.offsetHeight:0)+10;
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(link){
+    link.addEventListener('click',function(e){
+      var id=link.getAttribute('href');
+      if(id.length<2) return;
+      var t=document.querySelector(id);
+      if(!t) return;
+      e.preventDefault();
+      var y=t.getBoundingClientRect().top+window.pageYOffset-offset();
+      window.scrollTo({top:y<0?0:y,behavior:'smooth'});
+      history.replaceState(null,'',id);
+    });
+  });
+})();
+</script>
+</body>
+  </html>
